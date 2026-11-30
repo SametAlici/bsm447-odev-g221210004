@@ -169,6 +169,10 @@ export default function ListScreen({ navigation }) {
           style={[styles.colorButton, { backgroundColor: '#E1F5FE' }]}
           onPress={() => setBgColor('#E1F5FE')}
         />
+        <Pressable
+          style={[styles.colorButton, { backgroundColor: '#EDE7F6' }]}
+          onPress={() => setBgColor('#EDE7F6')}
+        />
       </ScrollView>
       <TextInput
         style={styles.search}
